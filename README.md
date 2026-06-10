@@ -22,11 +22,11 @@ Currently a Year 12 student in Melbourne. VCE is catching up to me...
 
 ## Currently Working On
 
-[![AcidBot](https://svg.bookmark.style/api?url=https://github.com/KXCVZNMX/AcidBot&mode=light&style=horizontal)](https://github.com/KXCVZNMX/AcidBot)
+![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=KXCVZNMX&repo=AcidBot)
 
 ## Contributing in 
 
-[![nearcade](https://svg.bookmark.style/api?url=https://github.com/naptie/nearcade&mode=light&style=horizontal)](https://github.com/naptie/nearcade)
+![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=naptie&repo=nearcade)
 
 ## Activity
 
