@@ -36,7 +36,7 @@ Currently a Year 12 student in Melbourne. VCE is catching up to me...
 
 Avid rhythm game enjoyer
  - Arcaea (13.07)
- - Paradigm: Reboot (172.13)
- - maimai (16303)
- - Chunithm (16.82)
- - SDVX (18.01)
+ - Paradigm: Reboot (173)
+ - maimai (16422)
+ - Chunithm (17.00)
+ - SDVX (18.29)
