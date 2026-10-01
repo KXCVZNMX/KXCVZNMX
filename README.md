@@ -22,7 +22,7 @@ Currently a Year 12 student in Melbourne. VCE is catching up to me...
 
 ## Currently Working On
 
-[![AcidBot](https://svg.bookmark.style/api?url=https://github.com/KXCVZNMX/AcidBot&mode=light&style=horizontal)](https://github.com/KXCVZNMX/AcidBot)
+VCE
 
 ## Contributing in 
 
