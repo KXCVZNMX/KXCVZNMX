@@ -2,8 +2,6 @@
 
 > *来了，爱了，送了她一颗星星，走了*
 
-Currently a Year 12 student in Melbourne. VCE is catching up to me...
-
 ## Tech Stack
 
 [![Rust](https://img.shields.io/badge/Rust-%23000000.svg?e&logo=rust&logoColor=white)](#)
